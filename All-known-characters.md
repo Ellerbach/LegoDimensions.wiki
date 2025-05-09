@@ -77,4 +77,4 @@
 |75|Bubbles|[The Powerpuff Girls](Characters%20The%20Powerpuff%20Girls)|Flying,Laser,Lantern Constructs,Rainbow LEGO Objects,Sonar Smash,Parseltongue Doors,Super Strength,Dive,Atlantis Elemental,Hearts Regenerate|
 |76|Buttercup|[The Powerpuff Girls](Characters%20The%20Powerpuff%20Girls)|Flying,Lantern Constructs,Super Strength,Super Strength Handles,Energy Shield,Gyrosphere Switch,Dive,Spinjitzu,Hearts Regenerate|
 |77|Starfire|[Teen Titans Go!](Characters%20Teen%20Titans%20Go!)|Atlantis Elemental,Acrobat,Laser,Rainbow LEGO Objects,Dive,Flying,Parseltongue Doors,Hearts Regenerate|
-|769|Supergirl Red Lantern|[DC Comics](Characters%20DC%20Comics)|Flying,Dive,Invulnerability,Super Strength,Laser,X-Ray Vision,Lantern Constructs,Dig,Grapple,Freeze Breath|
+|81|Supergirl Red Lantern|[DC Comics](Characters%20DC%20Comics)|Flying,Dive,Invulnerability,Super Strength,Laser,X-Ray Vision,Lantern Constructs,Dig,Grapple,Freeze Breath|
